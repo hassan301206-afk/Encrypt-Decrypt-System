@@ -1,8 +1,32 @@
 
 #include <iostream>
 #include <limits>
+#include <cstring>
+#include <cctype>
+#include <iomanip>
+#include <cstdio>
 
 using namespace std;
+
+
+
+// Maximum text buffer size.
+const int MAX_TEXT = 1000;
+
+// Maximum number of saved records.
+const int MAX_RECORDS = 50;
+
+// Number of English alphabet letters.
+const int ALPHA_SIZE = 26;
+
+// Structure to store cipher operation details.
+struct CipherRecord {
+    char title[50];
+    char cipherType[30];
+    char inputText[MAX_TEXT];
+    char outputText[MAX_TEXT];
+    char key[100];
+};
 
 // Function prototype
 void showMenu();
